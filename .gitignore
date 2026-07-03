@@ -1,0 +1,6 @@
+airgap-bundle/images/*.tar
+airgap-bundle/charts/*.tgz
+.env
+__pycache__/
+*.pyc
+.DS_Store
