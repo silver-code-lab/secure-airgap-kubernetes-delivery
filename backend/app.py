@@ -1,7 +1,4 @@
-try:
-    from flask import Flask, jsonify
-except ImportError as e:
-    raise ImportError("Flask is not installed. Please install it with: pip install flask") from e
+from flask import Flask, jsonify
 import os
 import socket
 from datetime import datetime, timezone
